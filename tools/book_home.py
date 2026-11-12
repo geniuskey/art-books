@@ -57,10 +57,10 @@ def build(book):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>
 <link rel="stylesheet" href="../shared/css/style.css">
 <script src="book.js"></script>
-<script src="../shared/js/shelf.js"></script>
+<script src="../catalog.js"></script>
 <script src="../shared/js/art.js"></script>
 <script src="../shared/js/common.js"></script>
-<script src="../shared/js/covers.js"></script>
+<script src="../shared/js/art-covers.js"></script>
 <style>
   .questions, .paths {{ display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }}
   .questions > div, .path {{ padding: 20px 22px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--bg-elev); }}

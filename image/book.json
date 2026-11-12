@@ -7,5 +7,20 @@
   "path": "image/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "사진과 이미지",
+  "code": "IMG",
+  "color": "#624183",
+  "colorDark": "#c2a0e3",
+  "motif": "histogram",
+  "topics": [
+    "노출",
+    "히스토그램",
+    "초점거리와 원근",
+    "심도",
+    "센서와 화소",
+    "색 보정",
+    "압축"
+  ],
+  "stage": "media"
 }

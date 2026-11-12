@@ -7,5 +7,20 @@
   "path": "history/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "미술사",
+  "code": "AHI",
+  "color": "#934333",
+  "colorDark": "#e7a18e",
+  "motif": "timeline",
+  "topics": [
+    "르네상스와 원근",
+    "바로크의 빛",
+    "인상주의",
+    "동아시아 회화",
+    "한국 미술",
+    "판화와 우키요에",
+    "팔레트 분석"
+  ],
+  "stage": "history"
 }

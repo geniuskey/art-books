@@ -7,5 +7,20 @@
   "path": "color/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "미술·디자인 색채 교과서",
+  "code": "ART",
+  "color": "#b5179e",
+  "colorDark": "#f27ad8",
+  "motif": "palette",
+  "topics": [
+    "빛과 지각",
+    "색 모델",
+    "혼색",
+    "색상환과 조화",
+    "명도·채도·대비",
+    "접근성",
+    "팔레트"
+  ],
+  "stage": "basics"
 }

@@ -106,9 +106,9 @@ with sync_playwright() as pw:
             if tag == "wide-light":
                 # 예시 그림 색 불변 검사: 라이트에서 두 번 찍어 움직이지 않는 그림만 비교한다
                 a1 = page.evaluate(ART_PRINT); page.wait_for_timeout(250); a2 = page.evaluate(ART_PRINT)
-                page.evaluate("() => AB.setTheme('dark')"); page.wait_for_timeout(250)
+                page.evaluate("() => (window.AB || window.ShelfHome).setTheme('dark')"); page.wait_for_timeout(250)
                 d1 = page.evaluate(ART_PRINT)
-                page.evaluate("() => AB.setTheme('light')"); page.wait_for_timeout(150)
+                page.evaluate("() => (window.AB || window.ShelfHome).setTheme('light')"); page.wait_for_timeout(150)
                 changed = [k for k in a1 if a1[k] == a2.get(k) and d1.get(k) != a1[k]]
                 if changed: probs.append(f"다크 모드에서 예시 그림 색이 바뀜: {changed}")
                 art_n = len(a1)

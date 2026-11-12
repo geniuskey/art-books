@@ -7,5 +7,20 @@
   "path": "product/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "디지털 제품 디자인",
+  "code": "PRD",
+  "color": "#35734c",
+  "colorDark": "#94cba5",
+  "motif": "userflow",
+  "topics": [
+    "사용자 조사",
+    "정보 구조",
+    "사용자 흐름",
+    "프로토타입",
+    "사용성 테스트",
+    "A/B 테스트",
+    "UX 라이팅"
+  ],
+  "stage": "design"
 }

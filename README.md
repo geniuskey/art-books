@@ -229,8 +229,11 @@ shared/css/style.css         공통 스타일(라이트/다크 토큰). 예시 �
 shared/js/common.js          공통 UI, 전역 AB: 레이아웃·검색·테마·퀴즈, 캔버스·차트·끌기, 흑백 보기·전/후 비교·색 견본
 shared/js/art.js             공통 계산 엔진, 전역 ART: 색 변환(sRGB·XYZ·Lab·OKLCH·HSL), ΔE2000, WCAG·APCA,
                              분광 모형, 쿠벨카–뭉크 물감 혼합, 색각이상(Machado 2009), 색순응, 배색, 팔레트, 투시·그림자
-shared/js/shelf.js, covers.js 서가 목록과 표지 그림
-shared/js/home.js, shared/css/home.css 서가 첫 화면
+catalog.js, catalog.json       서가 목록(생성 파일, tools/sync-catalog.py). 원본은 루트와 각 책의 book.json
+shelf.css, shared/js/shelf.js 서가 첫 화면(books.euiyun.com 공통 파일, 직접 수정하지 않음)
+shelf-local.css              서가 첫 화면의 ArtBook 전용 스타일(전시실 벽·나무 선반)
+shared/js/covers.js          서가 표지 그림(books.euiyun.com 공통 파일, 직접 수정하지 않음)
+shared/js/art-covers.js      책 홈 대표 그림과 OG 이미지(전역 AB_COVERS)
 shared/img/                  공공 도메인 작품 이미지(WebP) + credits.json
 color/                       ColorBook: book.js(장 목록), book.json, index.html, chapters/*.html
 tools/head.py                장 <head>·사이트맵·JSON-LD·크레딧 생성기

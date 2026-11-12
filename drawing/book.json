@@ -7,5 +7,20 @@
   "path": "drawing/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "드로잉",
+  "code": "DRW",
+  "color": "#485461",
+  "colorDark": "#acbac9",
+  "motif": "vanish",
+  "topics": [
+    "보이는 대로 보기",
+    "선과 해칭",
+    "1·2·3점 투시",
+    "타원",
+    "명암과 그림자",
+    "인체 비례",
+    "제스처"
+  ],
+  "stage": "basics"
 }

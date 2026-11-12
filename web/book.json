@@ -7,5 +7,20 @@
   "path": "web/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "웹 디자인",
+  "code": "WEB",
+  "color": "#087e8b",
+  "colorDark": "#71cbd5",
+  "motif": "browser",
+  "topics": [
+    "뷰포트",
+    "박스와 간격",
+    "레이아웃 그리드",
+    "반응형",
+    "디자인 토큰",
+    "컴포넌트와 상태",
+    "웹 접근성"
+  ],
+  "stage": "design"
 }

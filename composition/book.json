@@ -7,5 +7,20 @@
   "path": "composition/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "형태와 구도",
+  "code": "CMP",
+  "color": "#4338a0",
+  "colorDark": "#aaa2f2",
+  "motif": "spiral",
+  "topics": [
+    "점·선·면",
+    "형과 바탕",
+    "게슈탈트",
+    "시선의 흐름",
+    "균형과 리듬",
+    "3분할·황금비",
+    "여백과 자르기"
+  ],
+  "stage": "basics"
 }

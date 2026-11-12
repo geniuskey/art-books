@@ -2,7 +2,8 @@
 <!-- Copyright (c) 2026 geniuskey and ArtBook contributors.
      Executable code: MIT (see LICENSE-MIT).
      Text, illustrations, questions and explanations: CC-BY-4.0 (see LICENSE.md).
-     책장·분야 필터·통계는 shared/js/shelf.js 목록에서 그린다. 새 책은 그 파일에만 더하면 된다. -->
+     책장·분야 필터·지도·통계는 catalog.js(tools/sync-catalog.py가 book.json에서 생성)로 그린다.
+     shelf.css·shared/js/shelf.js·shared/js/covers.js는 books.euiyun.com의 공통 파일이다(tools/sync-shelf-kit.py). -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -24,10 +25,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://art.euiyun.com/#site","name":"ArtBook","alternateName":"아트북","url":"https://art.euiyun.com/","inLanguage":"ko","description":"보고, 만지고, 그려 보며 배우는 미술·시각 디자인 교과서 서가"}</script>
 <script>try { var theme = localStorage.getItem("ab-theme"); if (theme) document.documentElement.setAttribute("data-theme", theme); } catch (e) {}</script>
-<link rel="stylesheet" href="shared/css/home.css">
-<script src="shared/js/shelf.js"></script>
+<link rel="stylesheet" href="shelf.css">
+<link rel="stylesheet" href="shelf-local.css">
+<link rel="stylesheet" href="shared/css/cover-animations.css">
+<script src="catalog.js"></script>
 <script src="shared/js/covers.js"></script>
-<script defer src="shared/js/home.js"></script>
+<script defer src="shared/js/shelf.js"></script>
 <!-- Cloudflare Web Analytics -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3d6151a0abc94ede89285d462527fa80"}'></script>
 <!-- End Cloudflare Web Analytics -->
@@ -82,27 +85,27 @@
         <p>질문 하나를 골라 그림을 움직여 보세요. 각 실험은 해당 교과서의 그 장면으로 바로 이어집니다.</p>
       </div>
       <div class="experiments" id="experiments">
-        <a class="experiment" data-book="color" href="color/chapters/relativity.html#sim-one">
+        <a class="experiment" data-book="artbook-color" href="color/chapters/relativity.html#sim-one">
           <span class="experiment-image"><img src="shared/img/sims/color-sim-one.jpg" alt="한 색을 두 색으로 시뮬레이터 화면" width="598" height="520"></span>
           <span class="experiment-body"><span class="experiment-book">ColorBook · 색채</span><strong>같은 회색인데 왜 다르게 보일까?</strong><span class="experiment-desc">배경색을 바꾸며 한 색이 두 색처럼 보이는 순간을 찾아봅니다.</span><span class="experiment-action">한 색을 두 색으로 →</span></span>
         </a>
-        <a class="experiment" data-book="composition" href="composition/chapters/gestalt.html#sim-prox">
+        <a class="experiment" data-book="artbook-composition" href="composition/chapters/gestalt.html#sim-prox">
           <span class="experiment-image"><img src="shared/img/sims/composition-sim-prox.jpg" alt="가까움 시뮬레이터 화면" width="598" height="329"></span>
           <span class="experiment-body"><span class="experiment-book">CompositionBook · 형태와 구도</span><strong>점 몇 개를 옮기면 무리가 생길까?</strong><span class="experiment-desc">간격만 바꿔도 눈이 점들을 다르게 묶는 모습을 봅니다.</span><span class="experiment-action">가까움: 점을 끌어 무리 만들기 →</span></span>
         </a>
-        <a class="experiment" data-book="drawing" href="drawing/chapters/perspective1.html#sim-p1-vp">
+        <a class="experiment" data-book="artbook-drawing" href="drawing/chapters/perspective1.html#sim-p1-vp">
           <span class="experiment-image"><img src="shared/img/sims/drawing-sim-p1-vp.jpg" alt="소실점 시뮬레이터 화면" width="598" height="400"></span>
           <span class="experiment-body"><span class="experiment-book">DrawingBook · 드로잉</span><strong>소실점은 그림 속 어디에 있어야 할까?</strong><span class="experiment-desc">소실점을 끌어 보면 그림을 보는 사람이 선 자리가 함께 바뀝니다.</span><span class="experiment-action">소실점과 내가 선 자리 →</span></span>
         </a>
-        <a class="experiment" data-book="history" href="history/chapters/post.html#sim-po-mix">
+        <a class="experiment" data-book="artbook-history" href="history/chapters/post.html#sim-po-mix">
           <span class="experiment-image"><img src="shared/img/sims/history-sim-po-mix.jpg" alt="섞기와 점 찍기 비교 시뮬레이터 화면" width="598" height="371"></span>
           <span class="experiment-body"><span class="experiment-book">ArtHistoryBook · 미술사</span><strong>쇠라는 왜 물감을 섞지 않고 점을 찍었을까?</strong><span class="experiment-desc">팔레트에서 섞은 색과 점으로 나란히 찍은 색의 밝기를 견줍니다.</span><span class="experiment-action">섞기와 점 찍기 →</span></span>
         </a>
-        <a class="experiment" data-book="image" href="image/chapters/exposure.html#sim-dof">
+        <a class="experiment" data-book="artbook-image" href="image/chapters/exposure.html#sim-dof">
           <span class="experiment-image"><img src="shared/img/sims/image-sim-dof.jpg" alt="조리개와 심도 시뮬레이터 화면" width="598" height="374"></span>
           <span class="experiment-body"><span class="experiment-book">ImageBook · 사진과 이미지</span><strong>조리개를 열면 배경이 왜 흐려질까?</strong><span class="experiment-desc">f값을 바꾸고 초점을 옮기며 앞뒤가 녹는 정도를 봅니다.</span><span class="experiment-action">조리개와 심도 →</span></span>
         </a>
-        <a class="experiment" data-book="industrial" href="industrial/chapters/ergonomics.html#sim-avg">
+        <a class="experiment" data-book="artbook-industrial" href="industrial/chapters/ergonomics.html#sim-avg">
           <span class="experiment-image"><img src="shared/img/sims/industrial-sim-avg.jpg" alt="평균인 사람 찾기 시뮬레이터 화면" width="598" height="371"></span>
           <span class="experiment-body"><span class="experiment-book">IndustrialBook · 산업디자인</span><strong>모든 치수에서 평균인 사람은 있을까?</strong><span class="experiment-desc">겹치는 치수가 늘수록 "평균인 사람"이 얼마나 드물어지는지 셉니다.</span><span class="experiment-action">평균인 사람 찾기 →</span></span>
         </a>
@@ -119,26 +122,27 @@
         </div>
         <p>한 권은 한 가지 눈을 기릅니다. 처음이라면 색채에서, 궁금한 분야가 있다면 그 책에서 시작하세요.</p>
       </div>
+      <div class="shelf-map" id="shelf-map" aria-label="서가 지도"></div>
       <div class="path-list">
         <article class="path">
           <h3>처음이라면</h3>
           <p>색과 형태를 보는 눈에서 손으로 그리기까지</p>
-          <ol><li><a data-book="color" href="color/">색채</a></li><li><a data-book="composition" href="composition/">형태와 구도</a></li><li><a data-book="drawing" href="drawing/">드로잉</a></li></ol>
+          <ol><li><a data-book="artbook-color" href="color/">색채</a></li><li><a data-book="artbook-composition" href="composition/">형태와 구도</a></li><li><a data-book="artbook-drawing" href="drawing/">드로잉</a></li></ol>
         </article>
         <article class="path">
           <h3>작품을 읽고 싶다면</h3>
           <p>구도의 원리로 미술사와 사진을 다시 보기</p>
-          <ol><li><a data-book="composition" href="composition/">형태와 구도</a></li><li><a data-book="history" href="history/">미술사</a></li><li><a data-book="image" href="image/">사진과 이미지</a></li></ol>
+          <ol><li><a data-book="artbook-composition" href="composition/">형태와 구도</a></li><li><a data-book="artbook-history" href="history/">미술사</a></li><li><a data-book="artbook-image" href="image/">사진과 이미지</a></li></ol>
         </article>
         <article class="path">
           <h3>화면을 디자인한다면</h3>
           <p>글자에서 웹 화면, 제품의 흐름까지</p>
-          <ol><li><a data-book="type" href="type/">타이포그래피</a></li><li><a data-book="web" href="web/">웹 디자인</a></li><li><a data-book="product" href="product/">제품 디자인</a></li></ol>
+          <ol><li><a data-book="artbook-type" href="type/">타이포그래피</a></li><li><a data-book="artbook-web" href="web/">웹 디자인</a></li><li><a data-book="artbook-product" href="product/">제품 디자인</a></li></ol>
         </article>
         <article class="path">
           <h3>사물을 디자인한다면</h3>
           <p>스케치와 색에서 손에 쥐는 형태와 생산까지</p>
-          <ol><li><a data-book="drawing" href="drawing/">드로잉</a></li><li><a data-book="color" href="color/">색채</a></li><li><a data-book="industrial" href="industrial/">산업디자인</a></li></ol>
+          <ol><li><a data-book="artbook-drawing" href="drawing/">드로잉</a></li><li><a data-book="artbook-color" href="color/">색채</a></li><li><a data-book="artbook-industrial" href="industrial/">산업디자인</a></li></ol>
         </article>
       </div>
     </div>

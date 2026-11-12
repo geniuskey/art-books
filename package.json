@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "build": "euiyun-book build && node tools/katex-dist.mjs",
-    "test": "node tools/test-art.cjs && node --test tools/katex.test.mjs"
+    "catalog": "python3 tools/sync-catalog.py",
+    "test": "python3 tools/sync-catalog.py --check && node tools/test-art.cjs && node --test tools/katex.test.mjs"
   },
   "dependencies": {
     "@euiyun/book": "https://codeload.github.com/geniuskey/book/tar.gz/refs/tags/v0.1.3",

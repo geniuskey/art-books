@@ -17,5 +17,109 @@
     "web/book.json",
     "product/book.json",
     "industrial/book.json"
-  ]
+  ],
+  "themeKey": "ab-theme",
+  "footer": "화면에 보이는 색은 기기마다 다르다. 작품 이미지는 공공 도메인 자료이며 출처는 크레딧 페이지에 있다. 색채 심리 등 연구 결과가 엇갈리는 주제는 그 수준을 밝혀 두었다.",
+  "map": {
+    "title": "보고 만지며 배우는 미술과 디자인",
+    "desc": "색·형태·드로잉의 기초에서 글자와 이미지, 미술사를 거쳐 웹·제품·산업디자인으로 이어집니다.",
+    "groups": [
+      {
+        "id": "basics",
+        "name": "조형 기초",
+        "en": "Foundations",
+        "desc": "색·형태·드로잉으로 보는 눈과 그리는 손 기르기"
+      },
+      {
+        "id": "media",
+        "name": "글자와 이미지",
+        "en": "Type & Image",
+        "desc": "글자와 사진·디지털 이미지를 읽고 다루기"
+      },
+      {
+        "id": "history",
+        "name": "미술사",
+        "en": "Art History",
+        "desc": "사조의 흐름을 색·구도·기법의 변화로 읽기"
+      },
+      {
+        "id": "design",
+        "name": "디자인",
+        "en": "Design",
+        "desc": "웹·디지털 제품·산업 제품으로 쓰이는 디자인"
+      }
+    ],
+    "links": [
+      [
+        "artbook-color",
+        "artbook-composition",
+        "색과 형태로 시선 이끌기"
+      ],
+      [
+        "artbook-color",
+        "artbook-image",
+        "이미지의 색을 읽는 눈"
+      ],
+      [
+        "artbook-composition",
+        "artbook-drawing",
+        "구도를 손으로 표현하기"
+      ],
+      [
+        "artbook-composition",
+        "artbook-type",
+        "글자도 화면의 형태로 보기"
+      ],
+      [
+        "artbook-history",
+        "artbook-image",
+        "시대의 맥락에서 이미지 읽기"
+      ],
+      [
+        "artbook-type",
+        "artbook-web",
+        "웹 화면의 읽기 흐름 만들기"
+      ],
+      [
+        "artbook-web",
+        "artbook-product",
+        "화면에서 제품의 경험으로"
+      ],
+      [
+        "artbook-drawing",
+        "artbook-industrial",
+        "스케치에서 제품의 형태로"
+      ],
+      [
+        "artbook-composition",
+        "artbook-image",
+        "사진의 프레임·자르기와 구도"
+      ],
+      [
+        "artbook-composition",
+        "artbook-web",
+        "그리드·위계·여백으로 화면 구성하기"
+      ],
+      [
+        "artbook-color",
+        "artbook-web",
+        "팔레트·대비와 웹 접근성·디자인 토큰"
+      ],
+      [
+        "artbook-color",
+        "artbook-industrial",
+        "색·재료·마감으로 제품의 인상 설계하기"
+      ],
+      [
+        "artbook-history",
+        "artbook-composition",
+        "시대별 작품의 구도와 시선 흐름 분석하기"
+      ],
+      [
+        "artbook-product",
+        "artbook-industrial",
+        "사용자 조사·사용성과 물리적 제품의 인간공학"
+      ]
+    ]
+  }
 }

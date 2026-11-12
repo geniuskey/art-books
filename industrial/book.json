@@ -7,5 +7,20 @@
   "path": "industrial/",
   "field": "art",
   "status": "published",
-  "domain": "art.euiyun.com"
+  "domain": "art.euiyun.com",
+  "subtitle": "산업디자인",
+  "code": "IND",
+  "color": "#956214",
+  "colorDark": "#e3bb70",
+  "motif": "lamp",
+  "topics": [
+    "스케치와 도면",
+    "형태와 곡면",
+    "인간공학",
+    "재료",
+    "사출 성형",
+    "CMF",
+    "지속가능성"
+  ],
+  "stage": "design"
 }
