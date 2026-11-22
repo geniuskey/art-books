@@ -633,7 +633,7 @@
     foot.className = "ab-foot";
     const note = (BOOK && BOOK.footer) || SHELF.footer || "";
     foot.innerHTML = `${BOOK ? BOOK.title + " — " + BOOK.tagline : "ArtBook — 보고, 만지고, 그려 보며 배우는 미술·시각 디자인 교과서"}<br>${note}<br>
-      © 2026 geniuskey 및 ArtBook 기여자 · 콘텐츠 <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 코드 <a href="${shelfRoot}LICENSE-MIT">MIT</a> · <a href="${shelfRoot}LICENSE.md">라이선스 안내</a> · <a href="${shelfRoot}credits.html">이미지 크레딧</a> · <a href="${feedbackUrl}" target="_blank" rel="noopener">독자 의견</a>`;
+      © 2026 <a href="https://euiyun.com">Euiyun Lab</a> 및 ArtBook 기여자 · 콘텐츠 <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 코드 <a href="${shelfRoot}LICENSE-MIT">MIT</a> · <a href="${shelfRoot}LICENSE.md">라이선스 안내</a> · <a href="${shelfRoot}credits.html">이미지 크레딧</a> · <a href="${feedbackUrl}" target="_blank" rel="noopener">독자 의견</a>`;
     body.appendChild(foot);
 
     // quiz
