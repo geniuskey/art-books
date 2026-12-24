@@ -2,7 +2,7 @@
   "name": "artbook",
   "private": true,
   "scripts": {
-    "build": "euiyun-book build && node tools/katex-dist.mjs",
+    "build": "euiyun-book build && node tools/katex-dist.mjs && node tools/site-verification.mjs",
     "catalog": "python3 tools/sync-catalog.py",
     "test": "python3 tools/sync-catalog.py --check && node tools/test-art.cjs && node --test tools/katex.test.mjs"
   },
